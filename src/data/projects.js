@@ -239,7 +239,8 @@ export const projects = [
     subtitle: 'Simulador de montagem e explosão',
     description:
       'Simulador de montagem e vista explodida de um torno CNC, com modos de Realidade Virtual e Realidade Aumentada.',
-    image: null, // sem prévia por enquanto: o card exibe o placeholder
+    image: 'assets/projects/torno-cnc.webp',
+    imageSmall: 'assets/projects/torno-cnc-480.webp',
     url: 'https://luctrevisan.github.io/centur/',
     categories: ['vr', 'ar', 'webxr'],
     technologies: ['Babylon.js', 'WebXR'],
