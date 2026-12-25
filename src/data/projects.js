@@ -365,6 +365,26 @@ export const projects = [
     compatibility: ['Navegador com WebGL (desktop e mobile)', 'AR: Chrome no Android', 'VR: navegador do Meta Quest', 'Robô real: Chrome ou Edge no computador'],
   },
   {
+    id: 'cubotino-3d',
+    title: 'Cubotino 3D',
+    subtitle: 'Visualizador 3D e AR do robô',
+    description:
+      'Visualizador interativo do robô que resolve o cubo mágico: 18 peças identificadas, vista explodida e Realidade Aumentada no celular.',
+    image: 'assets/projects/cubotino-3d.webp',
+    imageSmall: 'assets/projects/cubotino-3d-480.webp',
+    url: 'https://luischiesse-source.github.io/cubotino/',
+    categories: ['ar', 'webxr'],
+    technologies: ['WebGL', 'WebXR', 'JavaScript'],
+    tags: ['robótica', 'cubo mágico', 'rubik', 'componentes', 'servo', 'ESP32'],
+    features: [
+      'Lista de 18 peças, com destaque e aproximação ao tocar',
+      'Vista explodida com controle de explosão',
+      'Movimentos de abrir a tampa e girar o suporte do cubo',
+      'Visualização em AR',
+    ],
+    compatibility: ['Navegador com WebGL (desktop e mobile)', 'AR: Chrome no Android'],
+  },
+  {
     id: 'silhueta-eva',
     title: 'Silhueta EVA',
     subtitle: 'Da foto ao corte a laser',

@@ -7,8 +7,8 @@ import { normalizeProjects, matchesQuery, matchesFilter, buildRows, safeUrl, fol
 const all = normalizeProjects(projects, categories);
 const search = (q) => all.filter((p) => matchesQuery(p, q)).map((p) => p.id);
 
-test('todos os 19 projetos são válidos', () => {
-  assert.equal(all.length, 19);
+test('todos os 20 projetos são válidos', () => {
+  assert.equal(all.length, 20);
   for (const p of all) {
     assert.ok(p.url?.startsWith('https://'), p.id);
     assert.ok(p.image === null || p.image.startsWith('assets/projects/'), p.id);
@@ -25,8 +25,8 @@ test('busca por nome, categoria, tecnologia e descrição (sem acento/caixa)', (
   assert.equal(search('Babylon').length, 14);
   assert.deepEqual(search('Digital Twin').sort(), ['atlas', 'furadeira', 'lathevision', 'mecmonitor', 'nexus-atlas']);
   assert.ok(search('VR').includes('morsa-xr'));
-  assert.deepEqual(search('AR').sort(), ['assistente', 'bomba-ra', 'cubotino', 'demo-one', 'ev-bz4x', 'ev-dolphin', 'kit-iot', 'lathevision', 'moenda', 'torno-cnc']);
-  assert.deepEqual(search('ra').sort(), ['assistente', 'bomba-ra', 'cubotino', 'demo-one', 'ev-bz4x', 'ev-dolphin', 'kit-iot', 'lathevision', 'moenda', 'torno-cnc']);
+  assert.deepEqual(search('AR').sort(), ['assistente', 'bomba-ra', 'cubotino', 'cubotino-3d', 'demo-one', 'ev-bz4x', 'ev-dolphin', 'kit-iot', 'lathevision', 'moenda', 'torno-cnc']);
+  assert.deepEqual(search('ra').sort(), ['assistente', 'bomba-ra', 'cubotino', 'cubotino-3d', 'demo-one', 'ev-bz4x', 'ev-dolphin', 'kit-iot', 'lathevision', 'moenda', 'torno-cnc']);
   assert.deepEqual(search('gêmeo digital').sort(), ['atlas', 'furadeira', 'lathevision', 'mecmonitor', 'nexus-atlas']);
   assert.deepEqual(search('MQTT').sort(), ['atlas', 'furadeira', 'lathevision', 'mecmonitor', 'nexus-atlas']);
   assert.deepEqual(search('ESP32-C3'), ['kit-iot']);
