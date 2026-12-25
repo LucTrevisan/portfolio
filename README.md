@@ -26,7 +26,7 @@ Edite **apenas** [src/data/projects.js](src/data/projects.js) e acrescente um ob
   image: 'assets/projects/minha-app.webp',        // 16:9 · ou null (placeholder)
   imageSmall: 'assets/projects/minha-app-480.webp', // opcional (srcset)
   url: 'https://exemplo.github.io/minha-app/',
-  categories: ['vr', 'ar', 'webxr', 'iot', 'digital-twin'],
+  categories: ['vr', 'ar', 'webxr', 'iot', 'digital-twin', 'web'],
   technologies: ['Babylon.js', 'WebXR'],
   // opcionais: subtitle, tags (busca), features, compatibility, featured
 }

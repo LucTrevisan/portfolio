@@ -111,7 +111,7 @@ export function ProjectModal({ categories, reducedMotion, onRequestClose }) {
     });
 
     content.replaceChildren(
-      h('div', { class: 'modal__media' }, ProjectImage(project, { eager: true, sizes: '(min-width: 800px) 760px, 100vw', alt: `Cena 3D da experiência ${project.title}` }), Badges(project, categories, 'modal__badges')),
+      h('div', { class: 'modal__media' }, ProjectImage(project, { eager: true, sizes: '(min-width: 800px) 760px, 100vw', alt: `Prévia de ${project.title}` }), Badges(project, categories, 'modal__badges')),
       h(
         'div',
         { class: 'modal__body' },

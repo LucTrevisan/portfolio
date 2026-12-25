@@ -11,7 +11,7 @@ const TECH = [
     filter: 'babylon',
     icon: 'cube',
     title: 'Babylon.js',
-    text: 'Motor 3D open source para a web, base das experiências do catálogo.',
+    text: 'Motor 3D open source para a web, base da maioria das experiências do catálogo.',
   },
   {
     filter: 'webxr',
@@ -72,7 +72,7 @@ export function Technologies({ projects, filters, onFilter }) {
       h(
         'p',
         { class: 'section-lead' },
-        'O XR LAB reúne simuladores de montagem, gêmeos digitais e demonstrações WebXR que rodam direto no navegador — do computador ao headset.'
+        'O XR LAB reúne simuladores de montagem, gêmeos digitais, demonstrações WebXR e aplicações web que rodam direto no navegador — do computador ao headset.'
       )
     )
   );
